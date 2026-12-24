@@ -60,7 +60,6 @@ dns:
   respect-rules: true
   fake-ip-filter:
     - RULE-SET:My-Private
-    - RULE-SET:fakeip-filter
   nameserver:
     - https://dns.cloudflare.com/dns-query
     - https://dns.google/dns-query
@@ -134,13 +133,6 @@ rule-providers:
     path: ./ruleset/Skk-Reject-IP.txt
     type: http
     url: https://ruleset.skk.moe/Clash/ip/reject.txt
-  fakeip-filter:
-    behavior: domain
-    format: text
-    interval: 43200
-    path: ./ruleset/clash_fake_ip_filter.txt
-    type: http
-    url: https://ruleset.skk.moe/Clash/domainset/clash_fake_ip_filter.txt
   Meta-AD-IP:
     behavior: ipcidr
     format: mrs
